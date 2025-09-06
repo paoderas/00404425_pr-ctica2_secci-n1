@@ -1,0 +1,60 @@
+/* Universal */
+* {
+    box-sizing: border-box;
+}
+
+/* Type or Tag */
+p {
+    margin-block: 1.5rem;
+}
+
+/* Classname */
+.class {
+    text-decoration: underline;
+}
+
+/* ID */
+#id {
+    font-family: monospace;
+}
+
+/* Relational */
+li:has(a) {
+    display: flex;
+}
+
+/* Descendant */
+header h1 {
+}
+
+/* Child */
+header > h1 {
+}
+
+/* General sibling */
+h1 ~ p {
+}
+
+/* Adjacent sibling */
+h1 + p {
+}
+
+/* Chained */
+h1, p {
+}
+
+.container {
+  display: flex;
+  gap: 1rem;
+}
+
+.item {
+  flex: 1; 
+}
+
+.item img {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+  display: block;
+}
